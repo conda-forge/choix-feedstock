@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: choix
-  version: 0.4.1
+  version: "0.5.0"
   python_min: "3.10"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 7c85d13845400932508c45a6a6a3e7a44f637969ffd506e1c7f5db07de1560b4
+  sha256: d390dfc055fcdbda0d234539b94847985623e2fb09f7a5e48791a637ec2b7778
 
 build:
   number: 0
